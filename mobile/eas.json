@@ -1,0 +1,27 @@
+{
+  "cli": {
+    "version": ">= 20.1.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_SUPABASE_URL": "https://ehpyrqyezozcofhcqjro.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVocHlycXllem96Y29maGNxanJvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODEzODk3MDMsImV4cCI6MjA5Njk2NTcwM30.f-8Zxn-P0pMnW5yKYPeIHP6lij6460zaErB_w6lt7FA"
+      }
+    },
+    "production": {
+      "autoIncrement": true
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

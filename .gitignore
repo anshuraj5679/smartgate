@@ -1,0 +1,22 @@
+node_modules/
+.expo/
+.next/
+dist/
+build/
+android/
+ios/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Arduino artifacts
+*.hex
+*.elf
+*.bin
+libraries/
+
+# OS files
+.DS_Store
+Thumbs.db
